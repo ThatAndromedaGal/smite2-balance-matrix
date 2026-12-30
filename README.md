@@ -4,6 +4,8 @@ An interactive chart of SMITE 2 ranked Conquest. Every god is plotted by how oft
 
 Live page: https://thatandromedagal.github.io/smite2-balance-matrix/
 
+![Matrix view](OB50%20Screenshot.png)
+
 ## How to read it
 
 - Right of the middle line: picked more than a fair share (overpicked).
